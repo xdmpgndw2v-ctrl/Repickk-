@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REPICK | Valorant Team</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: radial-gradient(circle at top, #0e1a2b, #05070c);
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(0,180,255,0.15), transparent);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  letter-spacing: 6px;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+/* SECTION */
+section {
+  padding: 80px 10%;
+}
+
+section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  border-left: 5px solid #00b4ff;
+  padding-left: 15px;
+}
+
+/* PLAYERS */
+.players {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* PLAYER BASE */
+.player {
+  width: 320px;
+  padding: 30px;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s;
+}
+
+.player:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+.player h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.player span {
+  opacity: 0.85;
+}
+
+/* REYNA CARD */
+.reyna {
+  background: linear-gradient(135deg, #1a0b2e, #3b135f);
+  box-shadow: 0 0 25px rgba(170,0,255,0.4);
+}
+
+.reyna::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(170,0,255,0.4), transparent);
+}
+
+/* NEON / SKYE CARD */
+.neon {
+  background: linear-gradient(135deg, #0b2e1a, #1aff6a);
+  box-shadow: 0 0 25px rgba(0,255,150,0.4);
+}
+
+.neon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,0,0.25), transparent);
+}
+
+/* ACADEMY */
+.academy {
+  background: linear-gradient(135deg, #0a1f2e, #001018);
+  border-radius: 20px;
+  padding: 50px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0,180,255,0.3);
+}
+
+.academy h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+}
+
+th {
+  background: rgba(0,180,255,0.15);
+}
+
+tr {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .players {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>REPICK</h1>
+  <p>Velocidade. Precisão. Domínio.</p>
+</div>
+
+<section>
+  <h2>Players</h2>
+  <div class="players">
+
+    <div class="player reyna">
+      <h3>zhzx</h3>
+      <span>Função: Duelista</span><br><br>
+      Sensi: 0.14<br>
+      DPI: 1600<br>
+      Resolução: 1920x1080<br><br>
+      <span>Entry fragger focado em impacto máximo e domínio de rounds.</span>
+    </div>
+
+    <div class="player neon">
+      <h3>JinXx</h3>
+      <span>Função: Flex</span><br><br>
+      Sensi: 0.14<br>
+      DPI: 1600<br>
+      Resolução: 1568x1024<br><br>
+      <span>Versatilidade, leitura rápida e suporte agressivo ao time.</span>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Academy</h2>
+  <div class="academy">
+    <h3>REPICK ACADEMY — ABERTO</h3>
+    <p>
+      Estamos recrutando novos jogadores para o academy.<br>
+      Buscamos comprometimento, mentalidade competitiva<br>
+      e vontade real de evoluir no cenário.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Campeonatos</h2>
+  <table>
+    <tr>
+      <th>Campeonato</th>
+      <th>Status</th>
+      <th>Ano</th>
+    </tr>
+    <tr>
+      <td>Valorant Premier</td>
+      <td>Em andamento</td>
+      <td>2026</td>
+    </tr>
+    <tr>
+      <td>Campeonatos Open</td>
+      <td>Planejado</td>
+      <td>2026</td>
+    </tr>
+  </table>
+
+  <p style="margin-top:30px; opacity:0.8;">
+    Atualmente disputando o <strong>Valorant Premier</strong>, com foco em evolução,
+    consistência e crescimento competitivo.
+  </p>
+</section>
+
+<footer>
+  © REPICK — Valorant Team
+</footer>
+
+</body>
+</html>
